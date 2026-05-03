@@ -1,6 +1,6 @@
 # Yashpal | DVA Specialist & Full-Stack Developer
 
-**Live Portfolio:** [portfolio-dva-three.vercel.app](https://portfolio-dva-three.vercel.app/)
+**Live Portfolio:** [dva-portfolio-plum-iota.vercel.app](https://dva-portfolio-plum-iota.vercel.app)
 
 Yashpal.2024@rishihood.edu.in | [GitHub](https://github.com/YashpalLohan) | [LinkedIn](https://www.linkedin.com/in/Yashpal-lohan/)
 
